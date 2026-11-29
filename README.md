@@ -2,7 +2,7 @@
 
 > **En une phrase.** Vingt cœurs Haswell-EP répartis sur deux sockets et 128 Go de DDR4 ECC en quatre barrettes de 32 Go : la puissance de calcul et la base NUMA de Hauru.
 
-**Fiche autonome** : tout ce qui est nécessaire pour identifier, diagnostiquer, remplacer et remettre en service ce composant de **Hauru** sans Internet. Dernière vérification : **2026-11-28** — openSUSE Tumbleweed (snapshot 20260919), noyau `7.2.6-1-default`.
+**Fiche autonome** : tout ce qui est nécessaire pour identifier, diagnostiquer, remplacer et remettre en service ce composant de **Hauru** sans Internet. Dernière vérification : **2026-11-29** — openSUSE Tumbleweed (snapshot 20260919), noyau `7.2.6-1-default`.
 
 > ⚠️ Les barrettes sont en **DDR4 ECC RDIMM** : ne jamais mélanger avec de la DDR4 non-ECC ou de la LRDIMM sans vérifier le support du BIOS.
 >
@@ -53,7 +53,7 @@ Deux sockets LGA2011-3 côte à côte, sous deux ventirads Dell. Les barrettes o
 | **Vitesse mémoire** | 2133 MT/s (DDR4-2133) |
 | **ECC** | RDIMM ECC, correction simple / détection double |
 | **TDP total** | 320 W pour les deux CPU |
-| **Températures** | 39–58 °C au repos (relevé du 28/11) |
+| **Températures** | 39–58 °C au repos (relevé du 29/11) |
 
 ## 4. Pilotes, firmware et configuration
 
@@ -152,7 +152,7 @@ Les fichiers listés ci-dessous sont versionnés dans [`references/`](references
 
 ## 9. Journal des interventions
 
-## 2026-11-28 — création de la fiche
+## 2026-11-29 — création de la fiche
 
 - Relevé `lscpu`, `numactl`, `lsmem`, compteurs EDAC : aucun CE/UE.
 - Population mémoire confirmée par `inxi -m` : 4× 32 Go, slots DIMM1/3 CPU1 et DIMM2/4 CPU2.
@@ -172,5 +172,5 @@ Les fichiers listés ci-dessous sont versionnés dans [`references/`](references
 > [`references/`](references/) avec leurs empreintes SHA-256 : si un lien
 > externe meurt, la copie locale reste la source de vérité.
 
-*Fiche générée le 2026-11-28 — toute modification manuelle doit être reportée dans
+*Fiche générée le 2026-11-29 — toute modification manuelle doit être reportée dans
 le générateur `scripts/hardware/cartes/` du dépôt parent.*
