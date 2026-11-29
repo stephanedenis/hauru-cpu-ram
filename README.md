@@ -148,9 +148,7 @@ Les fichiers listés ci-dessous sont versionnés dans [`references/`](references
 | Référence | Usage | Fichier local |
 |---|---|---|
 | Datasheet Intel Xeon E5-2687W v3 (volume 1) | spécifications, tensions, ordres | `intel-xeon-e5-2687w-v3-datasheet-vol1.pdf` |
-| Fiche ARK du E5-2687W v3 | résumé public des caractéristiques | `intel-ark-e5-2687w-v3.html` |
-| Manuel du propriétaire Dell T7910 | règles de population mémoire | `dell-t7910-owners-manual.pdf` |
-| Manuel du propriétaire Dell T7910 | règles de population mémoire | `dell-t7910-owners-manual.pdf` |
+| Fiche ARK du E5-2687W v3 | résumé public des caractéristiques | `intel-xeon-e5-2687w-v3-ark.pdf` |
 
 ## 9. Journal des interventions
 
