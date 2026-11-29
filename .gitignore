@@ -1,0 +1,6 @@
+# Journaux de diagnostic : rejouables, jamais versionnés
+logs/
+*.log
+__pycache__/
+.DS_Store
+*~
